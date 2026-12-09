@@ -4,12 +4,12 @@ CS @ Clemson University. I build full-stack apps, ML systems, and iOS apps and c
 
 ## 🔨 What I'm working on
 
-- **Open source**: [TruLens](https://github.com/truera/trulens) — implemented a deterministic `conversation_repetition` metric ([PR #2898](https://github.com/truera/trulens/pull/2898)); [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) — fixing a span memory leak in the boto3 SQS instrumentation
+- **Open source**: [TruLens](https://github.com/truera/trulens): implemented a deterministic `conversation_repetition` metric ([PR #2898](https://github.com/truera/trulens/pull/2898)); [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) — fixing a span memory leak in the boto3 SQS instrumentation
 - [**TaskQueue System**](https://github.com/kellytran969/taskqueue-system): distributed task queue in Python and FastAPI, with three priority levels, a separate worker process, retries with exponential backoff, a dead letter queue, and idempotency keys, backed by Redis with an in-memory fallback and covered by a 15-test pytest suite
-- [**TrafficPrediction**](https://github.com/kellytran969/TrafficPrediction) — real-time traffic forecasting across 5 U.S. metros: streaming ingestion → Postgres → XGBoost models → FastAPI + React dashboard, deployed on K8s
-- [**LearningTool**](https://github.com/kellytran969/LearningTool) — AI learning platform: Django REST + Postgres/Redis backend, React + TypeScript frontend, with a quiz-driven recommendation engine
-- [**EcoMarketPro**](https://github.com/kellytran969/EcoMarketPro) — eco-friendly e-commerce platform: MERN stack (MongoDB, Express, React, Node.js) with Stripe payments — JWT auth, product catalog, persistent cart, and checkout
-- [**SmartTrader**](https://github.com/kellytran969/SmartTrader) — full-stack trading platform: Python/FastAPI market-data engine with rate limiting + multi-level caching → Express API → React dashboard with real-time portfolio tracking and Stripe funding
+- [**TrafficPrediction**](https://github.com/kellytran969/TrafficPrediction): real-time traffic forecasting across 5 U.S. metros: streaming ingestion → Postgres → XGBoost models → FastAPI + React dashboard, deployed on K8s
+- [**LearningTool**](https://github.com/kellytran969/LearningTool): AI learning platform: Django REST + Postgres/Redis backend, React + TypeScript frontend, with a quiz-driven recommendation engine
+- [**EcoMarketPro**](https://github.com/kellytran969/EcoMarketPro): eco-friendly e-commerce platform: MERN stack (MongoDB, Express, React, Node.js) with Stripe payments — JWT auth, product catalog, persistent cart, and checkout
+- [**SmartTrader**](https://github.com/kellytran969/SmartTrader): full-stack trading platform: Python/FastAPI market-data engine with rate limiting + multi-level caching → Express API → React dashboard with real-time portfolio tracking and Stripe funding
 
 ## 🔧 Technologies
 
