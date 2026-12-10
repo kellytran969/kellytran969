@@ -4,7 +4,7 @@ CS @ Clemson University. I build full-stack apps, ML systems, and iOS apps and c
 
 ## 🔨 What I'm working on
 
-- **Open source**: [TruLens](https://github.com/truera/trulens): implemented a deterministic `conversation_repetition` metric ([PR #2898](https://github.com/truera/trulens/pull/2898)); [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) — fixing a span memory leak in the boto3 SQS instrumentation
+- **Open source**: [TruLens](https://github.com/truera/trulens): implemented a deterministic `conversation_repetition` metric ([PR #2898](https://github.com/truera/trulens/pull/2898)); [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) — fixing FastAPI instrumentation pickling so instrumented apps serialize for Ray Serve (issue #3467)
 - [**TaskQueue System**](https://github.com/kellytran969/taskqueue-system): distributed task queue in Python and FastAPI, with three priority levels, a separate worker process, retries with exponential backoff, a dead letter queue, and idempotency keys, backed by Redis with an in-memory fallback and covered by a 15-test pytest suite
 - [**TrafficPrediction**](https://github.com/kellytran969/TrafficPrediction): real-time traffic forecasting across 5 U.S. metros: streaming ingestion → Postgres → XGBoost models → FastAPI + React dashboard, deployed on K8s
 - [**LearningTool**](https://github.com/kellytran969/LearningTool): AI learning platform: Django REST + Postgres/Redis backend, React + TypeScript frontend, with a quiz-driven recommendation engine
